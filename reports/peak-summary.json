@@ -1,0 +1,1723 @@
+{
+  "release": "v1.1.0",
+  "production": {
+    "old": {
+      "jp": {
+        "n": 3840,
+        "received": 3829,
+        "missing": 11,
+        "missing_pct": 0.2865,
+        "avg": 66.373,
+        "p50": 66.791,
+        "p95": 77.495,
+        "p99": 80.718,
+        "max": 89.4,
+        "over150_or_missing": 11,
+        "pct_in_100ms": 99.7135
+      },
+      "hk": {
+        "tcp": {
+          "GPUX": {
+            "n": 720,
+            "received": 720,
+            "missing": 0,
+            "missing_pct": 0.0,
+            "avg": 161.751,
+            "p50": 123.132,
+            "p95": 313.793,
+            "p99": 438.196,
+            "max": 565.65,
+            "over150_or_missing": 225,
+            "pct_in_100ms": 0.0
+          },
+          "HY2": {
+            "n": 720,
+            "received": 720,
+            "missing": 0,
+            "missing_pct": 0.0,
+            "avg": 152.812,
+            "p50": 131.226,
+            "p95": 238.543,
+            "p99": 317.255,
+            "max": 400.267,
+            "over150_or_missing": 213,
+            "pct_in_100ms": 0.0
+          }
+        },
+        "udp": {
+          "GPUX": {
+            "n": 2880,
+            "received": 2857,
+            "missing": 23,
+            "missing_pct": 0.7986,
+            "avg": 132.722,
+            "p50": 131.536,
+            "p95": 138.623,
+            "p99": 143.071,
+            "max": 151.902,
+            "over150_or_missing": 26,
+            "pct_in_100ms": 0.0
+          },
+          "HY2": {
+            "n": 2880,
+            "received": 2442,
+            "missing": 438,
+            "missing_pct": 15.2083,
+            "avg": 132.945,
+            "p50": 132.52,
+            "p95": 135.178,
+            "p99": 141.699,
+            "max": 148.984,
+            "over150_or_missing": 438,
+            "pct_in_100ms": 0.0
+          }
+        },
+        "first": {
+          "GPUX": {
+            "n": 45,
+            "received": 45,
+            "missing": 0,
+            "missing_pct": 0.0,
+            "avg": 230.244,
+            "p50": 183.444,
+            "p95": 345.631,
+            "p99": 937.142,
+            "max": 937.142,
+            "over150_or_missing": 45,
+            "pct_in_100ms": 0.0
+          },
+          "HY2": {
+            "n": 45,
+            "received": 45,
+            "missing": 0,
+            "missing_pct": 0.0,
+            "avg": 225.492,
+            "p50": 191.279,
+            "p95": 311.716,
+            "p99": 501.663,
+            "max": 501.663,
+            "over150_or_missing": 45,
+            "pct_in_100ms": 0.0
+          }
+        },
+        "throughput": {
+          "GPUX": {
+            "down": {
+              "median": 0.8285,
+              "mn": 0.774,
+              "mx": 0.883,
+              "n": 2
+            },
+            "up": {
+              "median": 8.703,
+              "mn": 8.486,
+              "mx": 8.92,
+              "n": 2
+            }
+          },
+          "HY2": {
+            "down": {
+              "median": 11.112,
+              "mn": 8.865,
+              "mx": 13.359,
+              "n": 2
+            },
+            "up": {
+              "median": 8.1215,
+              "mn": 7.422,
+              "mx": 8.821,
+              "n": 2
+            }
+          }
+        }
+      },
+      "rounds": 3
+    },
+    "new": {
+      "jp": {
+        "n": 3840,
+        "received": 3834,
+        "missing": 6,
+        "missing_pct": 0.1562,
+        "avg": 60.369,
+        "p50": 59.895,
+        "p95": 62.894,
+        "p99": 72.278,
+        "max": 127.744,
+        "over150_or_missing": 6,
+        "pct_in_100ms": 99.7656
+      },
+      "hk": {
+        "tcp": {
+          "GPUX": {
+            "n": 720,
+            "received": 720,
+            "missing": 0,
+            "missing_pct": 0.0,
+            "avg": 161.545,
+            "p50": 132.71,
+            "p95": 271.906,
+            "p99": 394.367,
+            "max": 519.811,
+            "over150_or_missing": 168,
+            "pct_in_100ms": 0.0
+          },
+          "HY2": {
+            "n": 720,
+            "received": 720,
+            "missing": 0,
+            "missing_pct": 0.0,
+            "avg": 141.722,
+            "p50": 122.737,
+            "p95": 220.017,
+            "p99": 282.105,
+            "max": 375.575,
+            "over150_or_missing": 153,
+            "pct_in_100ms": 0.0
+          }
+        },
+        "udp": {
+          "GPUX": {
+            "n": 2880,
+            "received": 2870,
+            "missing": 10,
+            "missing_pct": 0.3472,
+            "avg": 118.04,
+            "p50": 116.923,
+            "p95": 125.026,
+            "p99": 131.548,
+            "max": 170.678,
+            "over150_or_missing": 14,
+            "pct_in_100ms": 0.0
+          },
+          "HY2": {
+            "n": 2880,
+            "received": 2455,
+            "missing": 425,
+            "missing_pct": 14.7569,
+            "avg": 123.395,
+            "p50": 122.59,
+            "p95": 128.744,
+            "p99": 135.924,
+            "max": 170.192,
+            "over150_or_missing": 430,
+            "pct_in_100ms": 0.0
+          }
+        },
+        "first": {
+          "GPUX": {
+            "n": 45,
+            "received": 45,
+            "missing": 0,
+            "missing_pct": 0.0,
+            "avg": 218.148,
+            "p50": 190.909,
+            "p95": 311.44,
+            "p99": 365.087,
+            "max": 365.087,
+            "over150_or_missing": 45,
+            "pct_in_100ms": 0.0
+          },
+          "HY2": {
+            "n": 45,
+            "received": 45,
+            "missing": 0,
+            "missing_pct": 0.0,
+            "avg": 202.603,
+            "p50": 182.3,
+            "p95": 293.235,
+            "p99": 372.591,
+            "max": 372.591,
+            "over150_or_missing": 45,
+            "pct_in_100ms": 0.0
+          }
+        },
+        "throughput": {
+          "GPUX": {
+            "down": {
+              "median": 10.344,
+              "mn": 8.933,
+              "mx": 11.755,
+              "n": 2
+            },
+            "up": {
+              "median": 8.8365,
+              "mn": 8.833,
+              "mx": 8.84,
+              "n": 2
+            }
+          },
+          "HY2": {
+            "down": {
+              "median": 10.8685,
+              "mn": 9.689,
+              "mx": 12.048,
+              "n": 2
+            },
+            "up": {
+              "median": 8.2725,
+              "mn": 7.713,
+              "mx": 8.832,
+              "n": 2
+            }
+          }
+        }
+      },
+      "rounds": 3
+    },
+    "final": {
+      "jp": {
+        "n": 13440,
+        "received": 13396,
+        "missing": 44,
+        "missing_pct": 0.3274,
+        "avg": 64.222,
+        "p50": 66.274,
+        "p95": 69.618,
+        "p99": 78.014,
+        "max": 90.711,
+        "over150_or_missing": 44,
+        "pct_in_100ms": 99.6726
+      },
+      "hk": {
+        "tcp": {
+          "GPUX": {
+            "n": 1920,
+            "received": 1920,
+            "missing": 0,
+            "missing_pct": 0.0,
+            "avg": 177.521,
+            "p50": 131.141,
+            "p95": 328.969,
+            "p99": 453.987,
+            "max": 701.246,
+            "over150_or_missing": 668,
+            "pct_in_100ms": 0.0
+          },
+          "HY2": {
+            "n": 1920,
+            "received": 1920,
+            "missing": 0,
+            "missing_pct": 0.0,
+            "avg": 146.255,
+            "p50": 125.142,
+            "p95": 225.391,
+            "p99": 288.765,
+            "max": 367.076,
+            "over150_or_missing": 430,
+            "pct_in_100ms": 0.0
+          }
+        },
+        "udp": {
+          "GPUX": {
+            "n": 7680,
+            "received": 7643,
+            "missing": 37,
+            "missing_pct": 0.4818,
+            "avg": 132.348,
+            "p50": 131.722,
+            "p95": 136.956,
+            "p99": 142.026,
+            "max": 152.221,
+            "over150_or_missing": 40,
+            "pct_in_100ms": 0.0
+          },
+          "HY2": {
+            "n": 7680,
+            "received": 6471,
+            "missing": 1209,
+            "missing_pct": 15.7422,
+            "avg": 127.151,
+            "p50": 126.741,
+            "p95": 129.23,
+            "p99": 136.057,
+            "max": 146.004,
+            "over150_or_missing": 1209,
+            "pct_in_100ms": 0.0
+          }
+        },
+        "first": {
+          "GPUX": {
+            "n": 80,
+            "received": 80,
+            "missing": 0,
+            "missing_pct": 0.0,
+            "avg": 220.826,
+            "p50": 188.759,
+            "p95": 334.406,
+            "p99": 516.754,
+            "max": 516.754,
+            "over150_or_missing": 80,
+            "pct_in_100ms": 0.0
+          },
+          "HY2": {
+            "n": 80,
+            "received": 80,
+            "missing": 0,
+            "missing_pct": 0.0,
+            "avg": 223.166,
+            "p50": 194.827,
+            "p95": 298.969,
+            "p99": 396.035,
+            "max": 396.035,
+            "over150_or_missing": 80,
+            "pct_in_100ms": 0.0
+          }
+        },
+        "throughput": {
+          "GPUX": {
+            "down": {
+              "median": 6.5485,
+              "mn": 6.341,
+              "mx": 6.732,
+              "n": 4
+            },
+            "up": {
+              "median": 8.8475,
+              "mn": 8.808,
+              "mx": 8.864,
+              "n": 4
+            }
+          },
+          "HY2": {
+            "down": {
+              "median": 8.8765,
+              "mn": 8.091,
+              "mx": 10.236,
+              "n": 4
+            },
+            "up": {
+              "median": 8.8585,
+              "mn": 8.232,
+              "mx": 8.907,
+              "n": 4
+            }
+          }
+        }
+      },
+      "rounds": 6
+    }
+  },
+  "paired": {
+    "rounds": [
+      {
+        "stock": {
+          "p50": 60.094,
+          "p95": 64.519,
+          "p99": 69.263,
+          "missing": 5,
+          "missing_pct": 0.3255
+        },
+        "pick-stock": {
+          "p50": 74.869,
+          "p95": 79.305,
+          "p99": 83.958,
+          "missing": 7,
+          "missing_pct": 0.4557
+        },
+        "early": {
+          "p50": 68.605,
+          "p95": 70.835,
+          "p99": 78.278,
+          "missing": 20,
+          "missing_pct": 1.3021
+        },
+        "pick-early": {
+          "p50": 67.961,
+          "p95": 69.856,
+          "p99": 77.71,
+          "missing": 13,
+          "missing_pct": 0.8464
+        },
+        "hy": {
+          "p50": 67.757,
+          "p95": 68.977,
+          "p99": 69.25,
+          "missing": 242,
+          "missing_pct": 15.7552
+        }
+      },
+      {
+        "stock": {
+          "p50": 76.418,
+          "p95": 81.082,
+          "p99": 85.784,
+          "missing": 12,
+          "missing_pct": 0.7812
+        },
+        "pick-stock": {
+          "p50": 66.797,
+          "p95": 71.401,
+          "p99": 75.985,
+          "missing": 5,
+          "missing_pct": 0.3255
+        },
+        "early": {
+          "p50": 75.588,
+          "p95": 77.267,
+          "p99": 84.679,
+          "missing": 9,
+          "missing_pct": 0.5859
+        },
+        "pick-early": {
+          "p50": 66.492,
+          "p95": 68.215,
+          "p99": 75.833,
+          "missing": 9,
+          "missing_pct": 0.5859
+        },
+        "hy": {
+          "p50": 69.139,
+          "p95": 69.939,
+          "p99": 70.092,
+          "missing": 223,
+          "missing_pct": 14.5182
+        }
+      },
+      {
+        "stock": {
+          "p50": 69.352,
+          "p95": 73.714,
+          "p99": 77.488,
+          "missing": 1,
+          "missing_pct": 0.0651
+        },
+        "pick-stock": {
+          "p50": 68.941,
+          "p95": 73.516,
+          "p99": 78.448,
+          "missing": 7,
+          "missing_pct": 0.4557
+        },
+        "early": {
+          "p50": 68.218,
+          "p95": 70.089,
+          "p99": 77.901,
+          "missing": 4,
+          "missing_pct": 0.2604
+        },
+        "pick-early": {
+          "p50": 66.495,
+          "p95": 67.998,
+          "p99": 75.386,
+          "missing": 6,
+          "missing_pct": 0.3906
+        },
+        "hy": {
+          "p50": 62.527,
+          "p95": 63.973,
+          "p99": 64.177,
+          "missing": 241,
+          "missing_pct": 15.6901
+        }
+      },
+      {
+        "stock": {
+          "p50": 76.4,
+          "p95": 81.055,
+          "p99": 85.974,
+          "missing": 8,
+          "missing_pct": 0.5208
+        },
+        "pick-stock": {
+          "p50": 67.349,
+          "p95": 72.02,
+          "p99": 76.447,
+          "missing": 7,
+          "missing_pct": 0.4557
+        },
+        "early": {
+          "p50": 75.296,
+          "p95": 76.828,
+          "p99": 84.336,
+          "missing": 7,
+          "missing_pct": 0.4557
+        },
+        "pick-early": {
+          "p50": 59.462,
+          "p95": 61.048,
+          "p99": 68.903,
+          "missing": 7,
+          "missing_pct": 0.4557
+        },
+        "hy": {
+          "p50": 75.203,
+          "p95": 76.389,
+          "p99": 76.658,
+          "missing": 267,
+          "missing_pct": 17.3828
+        }
+      },
+      {
+        "stock": {
+          "p50": 61.238,
+          "p95": 65.872,
+          "p99": 70.404,
+          "missing": 12,
+          "missing_pct": 0.7812
+        },
+        "pick-stock": {
+          "p50": 69.105,
+          "p95": 73.576,
+          "p99": 78.616,
+          "missing": 5,
+          "missing_pct": 0.3255
+        },
+        "early": {
+          "p50": 67.46,
+          "p95": 69.77,
+          "p99": 77.634,
+          "missing": 10,
+          "missing_pct": 0.651
+        },
+        "pick-early": {
+          "p50": 67.034,
+          "p95": 68.565,
+          "p99": 76.217,
+          "missing": 3,
+          "missing_pct": 0.1953
+        },
+        "hy": {
+          "p50": 73.773,
+          "p95": 75.037,
+          "p99": 75.315,
+          "missing": 243,
+          "missing_pct": 15.8203
+        }
+      },
+      {
+        "stock": {
+          "p50": 60.473,
+          "p95": 65.272,
+          "p99": 69.757,
+          "missing": 5,
+          "missing_pct": 0.3255
+        },
+        "pick-stock": {
+          "p50": 60.98,
+          "p95": 65.447,
+          "p99": 69.919,
+          "missing": 3,
+          "missing_pct": 0.1953
+        },
+        "early": {
+          "p50": 69.247,
+          "p95": 70.916,
+          "p99": 78.079,
+          "missing": 5,
+          "missing_pct": 0.3255
+        },
+        "pick-early": {
+          "p50": 68.239,
+          "p95": 69.846,
+          "p99": 77.568,
+          "missing": 8,
+          "missing_pct": 0.5208
+        },
+        "hy": {
+          "p50": 75.524,
+          "p95": 76.664,
+          "p99": 77.022,
+          "missing": 260,
+          "missing_pct": 16.9271
+        }
+      },
+      {
+        "stock": {
+          "p50": 59.819,
+          "p95": 64.33,
+          "p99": 69.497,
+          "missing": 2,
+          "missing_pct": 0.1302
+        },
+        "pick-stock": {
+          "p50": 61.159,
+          "p95": 65.882,
+          "p99": 70.377,
+          "missing": 6,
+          "missing_pct": 0.3906
+        },
+        "early": {
+          "p50": 60.735,
+          "p95": 62.454,
+          "p99": 69.755,
+          "missing": 5,
+          "missing_pct": 0.3255
+        },
+        "pick-early": {
+          "p50": 60.702,
+          "p95": 62.386,
+          "p99": 69.976,
+          "missing": 9,
+          "missing_pct": 0.5859
+        },
+        "hy": {
+          "p50": 62.154,
+          "p95": 63.445,
+          "p99": 63.682,
+          "missing": 234,
+          "missing_pct": 15.2344
+        }
+      },
+      {
+        "stock": {
+          "p50": 70.113,
+          "p95": 74.814,
+          "p99": 79.188,
+          "missing": 3,
+          "missing_pct": 0.1953
+        },
+        "pick-stock": {
+          "p50": 60.712,
+          "p95": 65.115,
+          "p99": 69.999,
+          "missing": 1,
+          "missing_pct": 0.0651
+        },
+        "early": {
+          "p50": 69.088,
+          "p95": 71.0,
+          "p99": 78.514,
+          "missing": 8,
+          "missing_pct": 0.5208
+        },
+        "pick-early": {
+          "p50": 62.012,
+          "p95": 63.565,
+          "p99": 71.843,
+          "missing": 3,
+          "missing_pct": 0.1953
+        },
+        "hy": {
+          "p50": 75.975,
+          "p95": 77.296,
+          "p99": 77.627,
+          "missing": 198,
+          "missing_pct": 12.8906
+        }
+      },
+      {
+        "stock": {
+          "p50": 67.445,
+          "p95": 71.843,
+          "p99": 77.141,
+          "missing": 2,
+          "missing_pct": 0.1302
+        },
+        "pick-stock": {
+          "p50": 67.169,
+          "p95": 71.867,
+          "p99": 76.426,
+          "missing": 8,
+          "missing_pct": 0.5208
+        },
+        "early": {
+          "p50": 67.525,
+          "p95": 69.11,
+          "p99": 76.939,
+          "missing": 5,
+          "missing_pct": 0.3255
+        },
+        "pick-early": {
+          "p50": 75.755,
+          "p95": 77.265,
+          "p99": 84.82,
+          "missing": 4,
+          "missing_pct": 0.2604
+        },
+        "hy": {
+          "p50": 59.336,
+          "p95": 60.812,
+          "p99": 61.002,
+          "missing": 207,
+          "missing_pct": 13.4766
+        }
+      },
+      {
+        "stock": {
+          "p50": 68.654,
+          "p95": 73.454,
+          "p99": 78.314,
+          "missing": 5,
+          "missing_pct": 0.3255
+        },
+        "pick-stock": {
+          "p50": 66.927,
+          "p95": 71.468,
+          "p99": 75.777,
+          "missing": 6,
+          "missing_pct": 0.3906
+        },
+        "early": {
+          "p50": 69.194,
+          "p95": 70.912,
+          "p99": 77.969,
+          "missing": 4,
+          "missing_pct": 0.2604
+        },
+        "pick-early": {
+          "p50": 67.032,
+          "p95": 68.623,
+          "p99": 76.537,
+          "missing": 10,
+          "missing_pct": 0.651
+        },
+        "hy": {
+          "p50": 74.939,
+          "p95": 76.06,
+          "p99": 76.366,
+          "missing": 233,
+          "missing_pct": 15.1693
+        }
+      },
+      {
+        "stock": {
+          "p50": 60.109,
+          "p95": 64.566,
+          "p99": 69.364,
+          "missing": 3,
+          "missing_pct": 0.1953
+        },
+        "pick-stock": {
+          "p50": 59.616,
+          "p95": 64.255,
+          "p99": 68.92,
+          "missing": 6,
+          "missing_pct": 0.3906
+        },
+        "early": {
+          "p50": 69.149,
+          "p95": 70.624,
+          "p99": 78.577,
+          "missing": 7,
+          "missing_pct": 0.4557
+        },
+        "pick-early": {
+          "p50": 60.859,
+          "p95": 62.403,
+          "p99": 69.617,
+          "missing": 3,
+          "missing_pct": 0.1953
+        },
+        "hy": {
+          "p50": 67.42,
+          "p95": 68.547,
+          "p99": 68.78,
+          "missing": 251,
+          "missing_pct": 16.3411
+        }
+      },
+      {
+        "stock": {
+          "p50": 68.69,
+          "p95": 73.145,
+          "p99": 77.831,
+          "missing": 3,
+          "missing_pct": 0.1953
+        },
+        "pick-stock": {
+          "p50": 60.603,
+          "p95": 65.084,
+          "p99": 69.851,
+          "missing": 11,
+          "missing_pct": 0.7161
+        },
+        "early": {
+          "p50": 75.175,
+          "p95": 76.785,
+          "p99": 84.314,
+          "missing": 4,
+          "missing_pct": 0.2604
+        },
+        "pick-early": {
+          "p50": 59.795,
+          "p95": 61.194,
+          "p99": 69.061,
+          "missing": 3,
+          "missing_pct": 0.1953
+        },
+        "hy": {
+          "p50": 68.074,
+          "p95": 69.252,
+          "p99": 69.55,
+          "missing": 223,
+          "missing_pct": 14.5182
+        }
+      },
+      {
+        "stock": {
+          "p50": 67.586,
+          "p95": 72.007,
+          "p99": 77.243,
+          "missing": 5,
+          "missing_pct": 0.3255
+        },
+        "pick-stock": {
+          "p50": 67.346,
+          "p95": 71.912,
+          "p99": 76.354,
+          "missing": 8,
+          "missing_pct": 0.5208
+        },
+        "early": {
+          "p50": 66.246,
+          "p95": 67.747,
+          "p99": 75.613,
+          "missing": 3,
+          "missing_pct": 0.1953
+        },
+        "pick-early": {
+          "p50": 59.668,
+          "p95": 61.391,
+          "p99": 69.257,
+          "missing": 7,
+          "missing_pct": 0.4557
+        },
+        "hy": {
+          "p50": 60.912,
+          "p95": 62.073,
+          "p99": 62.378,
+          "missing": 239,
+          "missing_pct": 15.5599
+        }
+      },
+      {
+        "stock": {
+          "p50": 77.135,
+          "p95": 82.158,
+          "p99": 86.905,
+          "missing": 10,
+          "missing_pct": 0.651
+        },
+        "pick-stock": {
+          "p50": 66.051,
+          "p95": 70.232,
+          "p99": 75.472,
+          "missing": 2,
+          "missing_pct": 0.1302
+        },
+        "early": {
+          "p50": 68.412,
+          "p95": 70.045,
+          "p99": 77.941,
+          "missing": 7,
+          "missing_pct": 0.4557
+        },
+        "pick-early": {
+          "p50": 68.649,
+          "p95": 70.205,
+          "p99": 77.997,
+          "missing": 6,
+          "missing_pct": 0.3906
+        },
+        "hy": {
+          "p50": 59.458,
+          "p95": 60.958,
+          "p99": 61.208,
+          "missing": 192,
+          "missing_pct": 12.5
+        }
+      },
+      {
+        "stock": {
+          "p50": 68.692,
+          "p95": 73.612,
+          "p99": 78.327,
+          "missing": 11,
+          "missing_pct": 0.7161
+        },
+        "pick-stock": {
+          "p50": 61.062,
+          "p95": 65.804,
+          "p99": 70.466,
+          "missing": 9,
+          "missing_pct": 0.5859
+        },
+        "early": {
+          "p50": 74.28,
+          "p95": 75.985,
+          "p99": 83.769,
+          "missing": 5,
+          "missing_pct": 0.3255
+        },
+        "pick-early": {
+          "p50": 60.663,
+          "p95": 62.303,
+          "p99": 70.339,
+          "missing": 7,
+          "missing_pct": 0.4557
+        },
+        "hy": {
+          "p50": 70.911,
+          "p95": 71.846,
+          "p99": 72.199,
+          "missing": 239,
+          "missing_pct": 15.5599
+        }
+      },
+      {
+        "stock": {
+          "p50": 67.234,
+          "p95": 71.598,
+          "p99": 76.65,
+          "missing": 4,
+          "missing_pct": 0.2604
+        },
+        "pick-stock": {
+          "p50": 60.271,
+          "p95": 64.749,
+          "p99": 69.774,
+          "missing": 2,
+          "missing_pct": 0.1302
+        },
+        "early": {
+          "p50": 74.711,
+          "p95": 76.659,
+          "p99": 84.544,
+          "missing": 10,
+          "missing_pct": 0.651
+        },
+        "pick-early": {
+          "p50": 67.321,
+          "p95": 68.75,
+          "p99": 76.723,
+          "missing": 6,
+          "missing_pct": 0.3906
+        },
+        "hy": {
+          "p50": 69.686,
+          "p95": 70.735,
+          "p99": 71.122,
+          "missing": 345,
+          "missing_pct": 22.4609
+        }
+      },
+      {
+        "stock": {
+          "p50": 68.826,
+          "p95": 73.542,
+          "p99": 78.433,
+          "missing": 6,
+          "missing_pct": 0.3906
+        },
+        "pick-stock": {
+          "p50": 67.144,
+          "p95": 71.735,
+          "p99": 76.343,
+          "missing": 5,
+          "missing_pct": 0.3255
+        },
+        "early": {
+          "p50": 67.496,
+          "p95": 69.061,
+          "p99": 76.797,
+          "missing": 6,
+          "missing_pct": 0.3906
+        },
+        "pick-early": {
+          "p50": 68.115,
+          "p95": 69.984,
+          "p99": 77.999,
+          "missing": 13,
+          "missing_pct": 0.8464
+        },
+        "hy": {
+          "p50": 69.176,
+          "p95": 70.207,
+          "p99": 70.468,
+          "missing": 227,
+          "missing_pct": 14.7786
+        }
+      },
+      {
+        "stock": {
+          "p50": 74.399,
+          "p95": 78.947,
+          "p99": 83.829,
+          "missing": 5,
+          "missing_pct": 0.3255
+        },
+        "pick-stock": {
+          "p50": 59.702,
+          "p95": 64.141,
+          "p99": 69.349,
+          "missing": 7,
+          "missing_pct": 0.4557
+        },
+        "early": {
+          "p50": 61.226,
+          "p95": 62.876,
+          "p99": 70.747,
+          "missing": 8,
+          "missing_pct": 0.5208
+        },
+        "pick-early": {
+          "p50": 60.55,
+          "p95": 62.697,
+          "p99": 69.862,
+          "missing": 6,
+          "missing_pct": 0.3906
+        },
+        "hy": {
+          "p50": 68.207,
+          "p95": 69.357,
+          "p99": 69.772,
+          "missing": 252,
+          "missing_pct": 16.4062
+        }
+      },
+      {
+        "stock": {
+          "p50": 67.264,
+          "p95": 71.902,
+          "p99": 76.569,
+          "missing": 10,
+          "missing_pct": 0.651
+        },
+        "pick-stock": {
+          "p50": 67.852,
+          "p95": 72.452,
+          "p99": 77.441,
+          "missing": 4,
+          "missing_pct": 0.2604
+        },
+        "early": {
+          "p50": 73.646,
+          "p95": 75.283,
+          "p99": 82.756,
+          "missing": 1,
+          "missing_pct": 0.0651
+        },
+        "pick-early": {
+          "p50": 61.842,
+          "p95": 63.603,
+          "p99": 71.81,
+          "missing": 4,
+          "missing_pct": 0.2604
+        },
+        "hy": {
+          "p50": 67.815,
+          "p95": 69.145,
+          "p99": 69.508,
+          "missing": 328,
+          "missing_pct": 21.3542
+        }
+      },
+      {
+        "stock": {
+          "p50": 59.112,
+          "p95": 63.645,
+          "p99": 68.618,
+          "missing": 2,
+          "missing_pct": 0.1302
+        },
+        "pick-stock": {
+          "p50": 68.052,
+          "p95": 72.666,
+          "p99": 77.862,
+          "missing": 3,
+          "missing_pct": 0.1953
+        },
+        "early": {
+          "p50": 60.822,
+          "p95": 62.651,
+          "p99": 70.269,
+          "missing": 5,
+          "missing_pct": 0.3255
+        },
+        "pick-early": {
+          "p50": 74.575,
+          "p95": 76.819,
+          "p99": 84.256,
+          "missing": 11,
+          "missing_pct": 0.7161
+        },
+        "hy": {
+          "p50": 76.551,
+          "p95": 77.712,
+          "p99": 78.083,
+          "missing": 212,
+          "missing_pct": 13.8021
+        }
+      }
+    ],
+    "metrics": {
+      "stock": {
+        "n": 30720,
+        "received": 30606,
+        "missing": 114,
+        "missing_pct": 0.3711,
+        "avg": 68.031,
+        "p50": 68.15,
+        "p95": 77.605,
+        "p99": 81.175,
+        "max": 88.486,
+        "over150_or_missing": 114,
+        "pct_in_100ms": 99.6289
+      },
+      "pick-stock": {
+        "n": 30720,
+        "received": 30608,
+        "missing": 112,
+        "missing_pct": 0.3646,
+        "avg": 65.646,
+        "p50": 66.462,
+        "p95": 74.332,
+        "p99": 77.827,
+        "max": 85.913,
+        "over150_or_missing": 112,
+        "pct_in_100ms": 99.6354
+      },
+      "early": {
+        "n": 30720,
+        "received": 30587,
+        "missing": 133,
+        "missing_pct": 0.4329,
+        "avg": 69.329,
+        "p50": 68.833,
+        "p95": 76.045,
+        "p99": 78.348,
+        "max": 86.337,
+        "over150_or_missing": 133,
+        "pct_in_100ms": 99.5671
+      },
+      "pick-early": {
+        "n": 30720,
+        "received": 30582,
+        "missing": 138,
+        "missing_pct": 0.4492,
+        "avg": 65.385,
+        "p50": 66.283,
+        "p95": 75.571,
+        "p99": 77.037,
+        "max": 86.851,
+        "over150_or_missing": 138,
+        "pct_in_100ms": 99.5508
+      },
+      "hy": {
+        "n": 30720,
+        "received": 25864,
+        "missing": 4856,
+        "missing_pct": 15.8073,
+        "avg": 68.698,
+        "p50": 68.782,
+        "p95": 76.453,
+        "p99": 77.273,
+        "max": 81.367,
+        "over150_or_missing": 4856,
+        "pct_in_100ms": 84.1927
+      }
+    },
+    "skew_p99_upper_ms": 0.342,
+    "timing": {
+      "early-single": {
+        "ready": {
+          "n": 20,
+          "received": 20,
+          "missing": 0,
+          "missing_pct": 0.0,
+          "avg": 227.133,
+          "p50": 149.465,
+          "p95": 399.482,
+          "p99": 401.814,
+          "max": 401.814,
+          "over150_or_missing": 10,
+          "pct_in_100ms": 0.0
+        },
+        "retried": 7
+      },
+      "early-selected": {
+        "ready": {
+          "n": 20,
+          "received": 20,
+          "missing": 0,
+          "missing_pct": 0.0,
+          "avg": 132.593,
+          "p50": 133.121,
+          "p95": 151.653,
+          "p99": 154.077,
+          "max": 154.077,
+          "over150_or_missing": 2,
+          "pct_in_100ms": 0.0
+        },
+        "retried": 0
+      },
+      "stock-single": {
+        "ready": {
+          "n": 20,
+          "received": 20,
+          "missing": 0,
+          "missing_pct": 0.0,
+          "avg": 198.974,
+          "p50": 140.187,
+          "p95": 389.43,
+          "p99": 401.943,
+          "max": 401.943,
+          "over150_or_missing": 8,
+          "pct_in_100ms": 0.0
+        },
+        "retried": 5
+      },
+      "stock-selected": {
+        "ready": {
+          "n": 20,
+          "received": 20,
+          "missing": 0,
+          "missing_pct": 0.0,
+          "avg": 144.853,
+          "p50": 135.228,
+          "p95": 154.442,
+          "p99": 371.876,
+          "max": 371.876,
+          "over150_or_missing": 2,
+          "pct_in_100ms": 0.0
+        },
+        "retried": 1
+      }
+    },
+    "verified_races": 40,
+    "min_sockets": 1,
+    "max_sockets": 1,
+    "p95_delta": {
+      "stock": {
+        "median": -5.2735,
+        "min": -20.007,
+        "max": 13.174,
+        "less": 15,
+        "more": 5,
+        "same": 0
+      },
+      "pick-stock": {
+        "median": -3.0155,
+        "min": -10.972,
+        "max": 5.398,
+        "less": 16,
+        "more": 4,
+        "same": 0
+      },
+      "early": {
+        "median": -2.19,
+        "min": -15.78,
+        "max": 14.168,
+        "less": 16,
+        "more": 4,
+        "same": 0
+      },
+      "hy": {
+        "median": -3.7635,
+        "min": -15.341,
+        "max": 16.453,
+        "less": 16,
+        "more": 4,
+        "same": 0
+      }
+    }
+  },
+  "bf6": {
+    "isolated": {
+      "n": 2048,
+      "received": 2042,
+      "missing": 6,
+      "missing_pct": 0.293,
+      "avg": 69.186,
+      "p50": 68.783,
+      "p95": 75.104,
+      "p99": 80.542,
+      "max": 84.859,
+      "over150_or_missing": 6,
+      "pct_in_100ms": 99.707
+    },
+    "production": {
+      "n": 2048,
+      "received": 2034,
+      "missing": 14,
+      "missing_pct": 0.6836,
+      "avg": 72.924,
+      "p50": 74.351,
+      "p95": 78.653,
+      "p99": 85.357,
+      "max": 89.323,
+      "over150_or_missing": 14,
+      "pct_in_100ms": 99.3164
+    }
+  },
+  "android": [
+    {
+      "all": {
+        "n": 640,
+        "received": 626,
+        "missing": 14,
+        "missing_pct": 2.1875,
+        "avg": 62.46,
+        "p50": 60.68,
+        "p95": 69.94,
+        "p99": 113.24,
+        "max": 207.94,
+        "over150_or_missing": 18,
+        "pct_in_100ms": 96.5625
+      },
+      "first": {
+        "n": 64,
+        "received": 53,
+        "missing": 11,
+        "missing_pct": 17.1875,
+        "avg": 76.076,
+        "p50": 60.83,
+        "p95": 176.55,
+        "p99": 207.94,
+        "max": 207.94,
+        "over150_or_missing": 15,
+        "pct_in_100ms": 70.3125
+      },
+      "steady": {
+        "n": 576,
+        "received": 573,
+        "missing": 3,
+        "missing_pct": 0.5208,
+        "avg": 61.201,
+        "p50": 60.67,
+        "p95": 67.17,
+        "p99": 72.18,
+        "max": 74.05,
+        "over150_or_missing": 3,
+        "pct_in_100ms": 99.4792
+      }
+    },
+    {
+      "all": {
+        "n": 640,
+        "received": 638,
+        "missing": 2,
+        "missing_pct": 0.3125,
+        "avg": 61.257,
+        "p50": 60.62,
+        "p95": 63.05,
+        "p99": 72.82,
+        "max": 122.47,
+        "over150_or_missing": 2,
+        "pct_in_100ms": 99.375
+      },
+      "first": {
+        "n": 64,
+        "received": 64,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "avg": 64.257,
+        "p50": 60.83,
+        "p95": 75.03,
+        "p99": 122.47,
+        "max": 122.47,
+        "over150_or_missing": 0,
+        "pct_in_100ms": 96.875
+      },
+      "steady": {
+        "n": 576,
+        "received": 574,
+        "missing": 2,
+        "missing_pct": 0.3472,
+        "avg": 60.923,
+        "p50": 60.61,
+        "p95": 61.85,
+        "p99": 71.06,
+        "max": 81.51,
+        "over150_or_missing": 2,
+        "pct_in_100ms": 99.6528
+      }
+    }
+  ],
+  "timing_control": {
+    "rounds": 8,
+    "conditions": {
+      "stock": {
+        "n": 30720,
+        "received": 30559,
+        "missing": 161,
+        "missing_pct": 0.5241,
+        "avg": 71.981,
+        "p50": 73.053,
+        "p95": 78.707,
+        "p99": 83.538,
+        "max": 94.025,
+        "over150_or_missing": 161,
+        "pct_in_100ms": 99.4759,
+        "max_consecutive": 2,
+        "round_p95_median": 76.47,
+        "first_interval_us": {
+          "p50": 4129.5,
+          "p95": 4270.0
+        },
+        "extra_interval_us": 9345.0,
+        "fec_used": 4781,
+        "extra_used": 678,
+        "untagged": 0
+      },
+      "early": {
+        "n": 30720,
+        "received": 30548,
+        "missing": 172,
+        "missing_pct": 0.5599,
+        "avg": 71.693,
+        "p50": 72.687,
+        "p95": 76.651,
+        "p99": 83.59,
+        "max": 92.631,
+        "over150_or_missing": 172,
+        "pct_in_100ms": 99.4401,
+        "max_consecutive": 2,
+        "round_p95_median": 73.572,
+        "first_interval_us": {
+          "p50": 1126.5,
+          "p95": 1193.0
+        },
+        "extra_interval_us": 9297.5,
+        "fec_used": 4864,
+        "extra_used": 727,
+        "untagged": 0
+      },
+      "hy": {
+        "n": 30720,
+        "received": 25662,
+        "missing": 5058,
+        "missing_pct": 16.4648,
+        "avg": 71.474,
+        "p50": 71.119,
+        "p95": 76.422,
+        "p99": 77.423,
+        "max": 91.073,
+        "over150_or_missing": 5058,
+        "pct_in_100ms": 83.5352,
+        "max_consecutive": 5,
+        "round_p95_median": 73.091
+      }
+    },
+    "delta": {
+      "stock": {
+        "p95": {
+          "average": -2.69437,
+          "median": -2.6825,
+          "lo": -2.88775,
+          "hi": -2.52212,
+          "less": 8,
+          "more": 0
+        },
+        "p99": {
+          "average": 0.08463,
+          "median": 0.017,
+          "lo": -0.061,
+          "hi": 0.25088,
+          "less": 3,
+          "more": 5
+        },
+        "missing_pct": {
+          "average": 0.03582,
+          "median": 0.0521,
+          "lo": -0.07163,
+          "hi": 0.15629,
+          "less": 3,
+          "more": 5
+        }
+      },
+      "hy": {
+        "p95": {
+          "average": 0.52813,
+          "median": 0.4775,
+          "lo": 0.4,
+          "hi": 0.70463,
+          "less": 0,
+          "more": 8
+        },
+        "p99": {
+          "average": 7.28225,
+          "median": 7.665,
+          "lo": 6.4785,
+          "hi": 7.9045,
+          "less": 0,
+          "more": 8
+        },
+        "missing_pct": {
+          "average": -15.90495,
+          "median": -15.1302,
+          "lo": -17.46421,
+          "hi": -14.59308,
+          "less": 8,
+          "more": 0
+        }
+      }
+    },
+    "within_round_skew_ms": 0.217
+  },
+  "timer_comparison": {
+    "rounds": 5,
+    "conditions": {
+      "stock": {
+        "n": 19200,
+        "received": 19116,
+        "missing": 84,
+        "missing_pct": 0.4375,
+        "avg": 68.568,
+        "p50": 69.022,
+        "p95": 78.082,
+        "p99": 81.553,
+        "max": 106.131,
+        "over150_or_missing": 84,
+        "pct_in_100ms": 99.5521,
+        "max_consecutive": 2,
+        "round_p95_median": 73.823,
+        "first_interval_us": {
+          "p50": 4103,
+          "p95": 4287
+        },
+        "extra_interval_us": 9457,
+        "fec_used": 3018,
+        "extra_used": 438,
+        "untagged": 3,
+        "cpu_pct": 2.334
+      },
+      "early": {
+        "n": 19200,
+        "received": 19106,
+        "missing": 94,
+        "missing_pct": 0.4896,
+        "avg": 68.172,
+        "p50": 69.208,
+        "p95": 77.804,
+        "p99": 81.575,
+        "max": 110.012,
+        "over150_or_missing": 94,
+        "pct_in_100ms": 99.4948,
+        "max_consecutive": 1,
+        "round_p95_median": 70.982,
+        "first_interval_us": {
+          "p50": 1108,
+          "p95": 1265
+        },
+        "extra_interval_us": 9265,
+        "fec_used": 3006,
+        "extra_used": 415,
+        "untagged": 2,
+        "cpu_pct": 2.2324
+      },
+      "fine": {
+        "n": 19200,
+        "received": 19098,
+        "missing": 102,
+        "missing_pct": 0.5312,
+        "avg": 68.123,
+        "p50": 68.722,
+        "p95": 77.542,
+        "p99": 82.577,
+        "max": 108.333,
+        "over150_or_missing": 102,
+        "pct_in_100ms": 99.4531,
+        "max_consecutive": 1,
+        "round_p95_median": 70.361,
+        "first_interval_us": {
+          "p50": 824,
+          "p95": 1017
+        },
+        "extra_interval_us": 9068,
+        "fec_used": 3015,
+        "extra_used": 436,
+        "untagged": 3,
+        "cpu_pct": 2.248
+      },
+      "hy": {
+        "n": 19200,
+        "received": 16091,
+        "missing": 3109,
+        "missing_pct": 16.1927,
+        "avg": 68.088,
+        "p50": 69.233,
+        "p95": 77.522,
+        "p99": 78.146,
+        "max": 106.469,
+        "over150_or_missing": 3109,
+        "pct_in_100ms": 83.8021,
+        "max_consecutive": 5,
+        "round_p95_median": 70.226
+      }
+    },
+    "delta": {
+      "stock": {
+        "p95": {
+          "average": -3.0852,
+          "median": -3.023,
+          "lo": -3.3722,
+          "hi": -2.7982,
+          "less": 5,
+          "more": 0
+        },
+        "p99": {
+          "average": -0.323,
+          "median": -0.541,
+          "lo": -0.6862,
+          "hi": 0.1226,
+          "less": 4,
+          "more": 1
+        },
+        "missing_pct": {
+          "average": 0.09372,
+          "median": 0.0781,
+          "lo": 0.00516,
+          "hi": 0.17186,
+          "less": 1,
+          "more": 4
+        }
+      },
+      "early": {
+        "p95": {
+          "average": -0.1324,
+          "median": -0.222,
+          "lo": -0.4496,
+          "hi": 0.2018,
+          "less": 3,
+          "more": 2
+        },
+        "p99": {
+          "average": -0.2284,
+          "median": -0.218,
+          "lo": -0.5532,
+          "hi": 0.0964,
+          "less": 3,
+          "more": 2
+        },
+        "missing_pct": {
+          "average": 0.04166,
+          "median": 0.0521,
+          "lo": -0.01042,
+          "hi": 0.08334,
+          "less": 1,
+          "more": 4
+        }
+      },
+      "hy": {
+        "p95": {
+          "average": 0.304,
+          "median": 0.188,
+          "lo": 0.1504,
+          "hi": 0.4576,
+          "less": 0,
+          "more": 5
+        },
+        "p99": {
+          "average": 6.5862,
+          "median": 7.443,
+          "lo": 4.9212,
+          "hi": 7.4954,
+          "less": 0,
+          "more": 5
+        },
+        "missing_pct": {
+          "average": -15.66146,
+          "median": -15.1562,
+          "lo": -17.1094,
+          "hi": -14.5,
+          "less": 5,
+          "more": 0
+        }
+      }
+    },
+    "within_round_skew_ms": 0.302
+  },
+  "timer_deployed": "standard"
+}

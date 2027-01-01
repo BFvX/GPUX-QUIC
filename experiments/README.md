@@ -1,10 +1,10 @@
 # GPUX + BBR 隔离实验
 
-这里保留实验的构建方式。已发布的 Windows、Android 和服务端安装包继续使用原来的 GPUX 实现。切勿把实验目录中的临时二进制和正式发行文件混用。
+本页记录 v1.0.0-lab.1 的实验。复现请检出该历史标签。v1.1.0 已经在客户端和服务端启用 BBR，无需再使用 overlay。请勿把临时二进制和发行文件混用。
 
 ## 改动
 
-`bbr_overlay.py` 只为 Go 构建器生成一个 overlay，原有文件保持不变。在客户端建立 QUIC 连接和服务端接收 QUIC 连接后，调用 Xray 已有的 `congestion.UseBBR`，选择 `bbr.ProfileStandard`。其余 TLS、认证、流管理、超时、UDP 路径与纠错配置保持相同。当前常规构建不显式设置拥塞控制器，绑定的 quic-go 在 sent_packet_handler.go 中以 Reno 模式初始化。
+`bbr_overlay.py` 只为 Go 构建器生成一个 overlay，原有文件保持不变。在客户端建立 QUIC 连接和服务端接收 QUIC 连接后，调用 Xray 已有的 `congestion.UseBBR`，选择 `bbr.ProfileStandard`。其余 TLS、认证、流管理、超时、UDP 路径与纠错配置保持相同。v1.0.0-lab.1 常规构建未显式设置拥塞控制器，绑定的 quic-go 在 sent_packet_handler.go 中以 Reno 模式初始化。
 
 ## 本地复现
 

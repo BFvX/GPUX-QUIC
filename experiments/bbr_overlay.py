@@ -9,6 +9,8 @@ def generate(core,dest):
         ('server.go','func (s *Server) handleConnection(ctx context.Context, c *quic.Conn) {','func (s *Server) handleConnection(ctx context.Context, c *quic.Conn) {\n\tcongestion.UseBBR(c, bbr.ProfileStandard)')):
         original=core/'proxy/gpux/stream'/file
         text=original.read_text(encoding='utf8')
+        if 'congestion.UseBBR(' in text:
+            raise SystemExit('BBR already present. For the archived experiment use tag v1.0.0-lab.1.')
         pos='quic "github.com/apernet/quic-go"'
         assert text.count(pos)==1 and text.count(anchor)==1
         text=text.replace(pos,pos+'\n\t"github.com/xtls/xray-core/transport/internet/hysteria/congestion"\n\t"github.com/xtls/xray-core/transport/internet/hysteria/congestion/bbr"')

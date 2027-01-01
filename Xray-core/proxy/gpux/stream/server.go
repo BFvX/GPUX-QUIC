@@ -12,6 +12,8 @@ import (
 	"time"
 
 	quic "github.com/apernet/quic-go"
+	"github.com/xtls/xray-core/transport/internet/hysteria/congestion"
+	"github.com/xtls/xray-core/transport/internet/hysteria/congestion/bbr"
 )
 
 var reserved = []netip.Prefix{
@@ -130,6 +132,7 @@ func Listen(addr string, cert tls.Certificate) (*quic.Listener, error) {
 			InitialStreamReceiveWindow: 256 << 10, MaxStreamReceiveWindow: 4 << 20, MaxConnectionReceiveWindow: 12 << 20})
 }
 func (s *Server) handleConnection(ctx context.Context, c *quic.Conn) {
+	congestion.UseBBR(c, bbr.ProfileStandard)
 	stop := context.AfterFunc(ctx, func() { _ = c.CloseWithError(0, "stopping") })
 	defer stop()
 	defer c.CloseWithError(0, "closed")

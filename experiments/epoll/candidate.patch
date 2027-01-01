@@ -1,0 +1,171 @@
+--- a/GPUX-datagram/gpux_server.cpp
++++ b/GPUX-datagram/gpux_server.cpp
+@@ -32,6 +32,7 @@
+ #include <fcntl.h>
+ #include <netdb.h>
+ #include <sys/epoll.h>
++#include "gpux_epoll.h"
+ #include <unistd.h>
+ 
+ using SOCKET = int;
+@@ -2576,10 +2577,6 @@
+     }
+ }
+ 
+-int epoll_timeout_ms(std::uint64_t timeout_us) {
+-    const std::uint64_t timeout_ms = (timeout_us + 999) / 1000;
+-    return static_cast<int>(std::min<std::uint64_t>(timeout_ms, static_cast<std::uint64_t>(std::numeric_limits<int>::max())));
+-}
+ #endif
+ 
+ } // namespace
+@@ -2658,11 +2655,12 @@
+         return 1;
+     }
+ 
++    gpux::timing::EpollWait waiter;
+     while (!should_exit) {
+         constexpr std::uint64_t kDefaultSelectTimeoutUs = 200000;
+         const std::uint64_t select_timeout_us = next_fec_due_delay_us(options, sessions, kDefaultSelectTimeoutUs);
+         epoll_event events[kEpollMaxEvents]{};
+-        const int ready = epoll_wait(epoll_fd, events, kEpollMaxEvents, epoll_timeout_ms(select_timeout_us));
++        const int ready = waiter.wait(epoll_fd, events, kEpollMaxEvents, select_timeout_us);
+         if (ready < 0) {
+             if (errno == EINTR) {
+                 continue;
+--- /dev/null
++++ b/GPUX-datagram/gpux_epoll.h
+@@ -0,0 +1,57 @@
++#pragma once
++
++#include <cerrno>
++#include <cstdint>
++#include <limits>
++#include <sys/epoll.h>
++#include <sys/syscall.h>
++#include <time.h>
++#include <unistd.h>
++
++namespace gpux::timing {
++
++// Keep the compatible wait for idle, zero and whole-millisecond deadlines.
++constexpr int ceil_ms(std::uint64_t us) noexcept {
++    constexpr int limit = std::numeric_limits<int>::max();
++    return us / 1000 >= static_cast<std::uint64_t>(limit)
++        ? limit : static_cast<int>(us / 1000 + (us % 1000 != 0));
++}
++
++inline int wait_ns(int fd, epoll_event* events, int count, const timespec& timeout) {
++#if defined(SYS_epoll_pwait2) && defined(__LP64__)
++    // The 64-bit Linux timespec ABI matches the syscall even on older libc.
++    // No signal mask is installed.
++    return static_cast<int>(::syscall(SYS_epoll_pwait2, fd, events, count, &timeout,
++                                      nullptr, sizeof(std::uint64_t)));
++#else
++    (void)fd;
++    (void)events;
++    (void)count;
++    (void)timeout;
++    errno = ENOSYS;
++    return -1;
++#endif
++}
++
++class EpollWait {
++    bool precise_ = true;
++public:
++    bool precise_available() const noexcept { return precise_; }
++
++    template<class Fine = decltype(&wait_ns)>
++    int wait(int fd, epoll_event* events, int count, std::uint64_t us, Fine fine = wait_ns) {
++        if (precise_ && us % 1000 != 0) {
++            const timespec t{static_cast<time_t>(us / 1000000),
++                             static_cast<long>((us % 1000000) * 1000)};
++            const int n = fine(fd, events, count, t);
++            // Let the main loop recalculate deadlines on EINTR and surface other errors.
++            if (n >= 0 || (errno != ENOSYS && errno != EPERM && errno != EACCES)) {
++                return n;
++            }
++            precise_ = false;
++        }
++        return ::epoll_wait(fd, events, count, ceil_ms(us));
++    }
++};
++
++} // namespace gpux::timing
+--- /dev/null
++++ b/GPUX-datagram/gpux_epoll_tests.cpp
+@@ -0,0 +1,62 @@
++#include "gpux_epoll.h"
++#include <cassert>
++#include <cstdio>
++#include <initializer_list>
++#include <sys/eventfd.h>
++
++using gpux::timing::EpollWait;
++using gpux::timing::ceil_ms;
++
++int main() {
++    static_assert(ceil_ms(0) == 0 && ceil_ms(1) == 1 && ceil_ms(750) == 1);
++    static_assert(ceil_ms(1000) == 1 && ceil_ms(3500) == 4 && ceil_ms(9000) == 9);
++    static_assert(ceil_ms(UINT64_MAX) == std::numeric_limits<int>::max());
++    const int fd = epoll_create1(EPOLL_CLOEXEC);
++    const int signal = eventfd(0, EFD_CLOEXEC | EFD_NONBLOCK);
++    assert(fd >= 0 && signal >= 0);
++    epoll_event interest{};
++    interest.events = EPOLLIN;
++    interest.data.fd = signal;
++    assert(epoll_ctl(fd, EPOLL_CTL_ADD, signal, &interest) == 0);
++    epoll_event events[2]{};
++    EpollWait precise;
++    int calls = 0;
++    auto verify = [&](int ep, epoll_event* array, int n, const timespec& t) {
++        assert(ep == fd && array == events && n == 2);
++        assert(t.tv_sec == 0 && t.tv_nsec == 750000);
++        ++calls;
++        errno = EINTR;
++        return -1;
++    };
++    assert(precise.wait(fd, events, 2, 0, verify) == 0 && calls == 0);
++    assert(precise.wait(fd, events, 2, 750, verify) == -1 && errno == EINTR);
++    assert(calls == 1 && precise.precise_available());
++    assert(precise.wait(fd, events, 2, 750) == 0);
++    assert(eventfd_write(signal, 1) == 0);
++    assert(precise.wait(fd, events, 2, 750) == 1 && events[0].data.fd == signal);
++    assert(precise.wait(fd, events, 2, 9000, verify) == 1 && calls == 1);
++    for (int error : {ENOSYS, EPERM, EACCES}) {
++        EpollWait fallback;
++        int tried = 0;
++        auto denied = [&](int, epoll_event*, int, const timespec& t) {
++            ++tried;
++            assert(t.tv_sec == 1 && t.tv_nsec == 3500000);
++            errno = error;
++            return -1;
++        };
++        assert(fallback.wait(fd, events, 2, 1003500, denied) == 1);
++        assert(!fallback.precise_available());
++        assert(fallback.wait(fd, events, 2, 750, denied) == 1 && tried == 1);
++    }
++    auto bad = [](int, epoll_event*, int, const timespec&) {
++        errno = EBADF;
++        return -1;
++    };
++    EpollWait broken;
++    assert(broken.wait(fd, events, 2, 750, bad) == -1 && errno == EBADF);
++    assert(broken.precise_available());
++    close(signal);
++    close(fd);
++    std::printf("epoll timer checks passed, high resolution available: %s\n",
++                precise.precise_available() ? "yes" : "no");
++}
+--- a/GPUX-datagram/CMakeLists.txt
++++ b/GPUX-datagram/CMakeLists.txt
+@@ -16,4 +16,8 @@
+   target_compile_options(gpux_protocol_tests PRIVATE -UNDEBUG)
+   target_link_libraries(gpux_protocol_tests PRIVATE gpux_wire)
+   add_test(NAME gpux_datagram_regressions COMMAND gpux_protocol_tests)
++  add_executable(gpux_epoll_tests gpux_epoll_tests.cpp)
++  target_compile_features(gpux_epoll_tests PRIVATE cxx_std_17)
++  target_compile_options(gpux_epoll_tests PRIVATE -UNDEBUG)
++  add_test(NAME gpux_epoll_timing COMMAND gpux_epoll_tests)
+ endif()

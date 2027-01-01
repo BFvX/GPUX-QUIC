@@ -1,6 +1,6 @@
 # GPUX 的本地构建
 
-本目录包含 Xray-core、AndroidLibXrayLite、v2rayN、v2rayNG 四个本地分支的源码。实际提交 ID 见 `REVISIONS.json`。源代码包已展开 HEV 的子模块和 Windows 热键库。Android 使用同级目录中的 AndroidLibXrayLite，版本与 v2rayNG 记录的本地子模块相同。保持这些文件夹的相对位置，Go 模块会用相邻的 Xray-core。
+本目录包含 Xray-core、AndroidLibXrayLite、v2rayN、v2rayNG 和 rnetch。初始导入的基线见 `REVISIONS.json`，1.1 的代码以本仓库发行标签为准。源代码包已展开 HEV 的子模块和 Windows 热键库。保持这些文件夹的相对位置，Android 绑定使用同级目录中的 AndroidLibXrayLite 和 Xray-core。
 
 ## 重新构建
 
@@ -20,6 +20,10 @@
 - Python 3 仅用于本地签名和检查。签名时使用独立 PKCS#12 文件，口令由当前 Windows 用户的 DPAPI 保护。请自行备份签名材料。换电脑后若没有同一把签名密钥，重新生成的 APK 不能覆盖原安装。
 - 常规编译直接使用已生成的 protobuf 文件。更新协议字段后请同步重新生成 config.pb.go。
 - 构建缓存、SDK、私钥、真实节点和用户配置均不在源码包内。首次构建需要下载公开依赖。已安装部分脚本工具并不代表已授予其他电脑 SDK 许可。
+
+## 独立的游戏客户端
+
+上面的 All 只构建 Xray 系列。BF6 用的 rnetch 是独立的 Rust 程序，见 [构建与打包](rnetch/README.md)。C++ 数据报服务沿用原有二进制，通过 [服务参数](GPUX-datagram/gpux-datagram.service.example) 设置 750 微秒。构建 1.1 无需运行历史 BBR 实验脚本。
 
 ## 接口
 

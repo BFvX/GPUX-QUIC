@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<config>
+  <backend type="netfilter" />
+  <udp_transport type="gpux" />
+  <gpux host="192.0.2.7" port="24806" token="GENERATE_A_PRIVATE_KEY" encryption="chacha20-poly1305" mtu_payload="1400" deadline_ms="150" batch_window_us="0" pacing_interval_us="0" queue_limit="512" fec_uplink="0" fec_group_max_us="2000" />
+  <rules><rule name="bf6.exe" tcp="0" udp="1" /></rules>
+</config>

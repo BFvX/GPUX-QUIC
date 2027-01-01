@@ -43,7 +43,7 @@ output.mkdir(exist_ok=True,parents=True)
 (root/'logs').mkdir(exist_ok=True)
 report={}
 for suffix in ['arm64-v8a','universal','x86_64','armeabi-v7a','x86']:
-    p,=inp.glob('*gpux.1_'+suffix+'.apk')
+    p,=inp.glob('*gpux.2_'+suffix+'.apk')
     out=output/p.name
     run(*jars,'sign','--ks',key,'--ks-key-alias','gpux-ng','--ks-pass','env:GPUX_NG_SIGN','--key-pass','env:GPUX_NG_SIGN','--v4-signing-enabled','false','--out',out,p)
     info=run(*jars,'verify','--verbose','--print-certs',out)
@@ -51,7 +51,7 @@ for suffix in ['arm64-v8a','universal','x86_64','armeabi-v7a','x86']:
     cert=re.search(r'certificate SHA-256 digest: ([a-f0-9]+)',info)[1]
     run(bt/'zipalign.exe','-c','-P','16','4',out)
     badging=run(bt/'aapt2.exe','dump','badging',out)
-    assert "package: name='com.v2ray.ang.gpux'" in badging and "versionName='2.4.10-gpux.1'" in badging and 'application-debuggable' not in badging
+    assert "package: name='com.v2ray.ang.gpux'" in badging and "versionName='2.4.10-gpux.2'" in badging and 'application-debuggable' not in badging
     with zipfile.ZipFile(out) as z:
         assert z.testzip() is None
         assert all(z.getinfo('assets/'+f).file_size>50000 for f in ['geoip.dat','geosite.dat','geoip-only-cn-private.dat'])
@@ -65,6 +65,7 @@ for suffix in ['arm64-v8a','universal','x86_64','armeabi-v7a','x86']:
             if name.endswith('/libgojni.so'):assert b'gpux-stream/1' in data and b'proxy/gpux' in data and b'WarmupDefault' in data
             if name.endswith('/libgojni.so'):
                 assert b'../Xray-core' in data and b'../AndroidLibXrayLite' in data
+                assert b'GPUX_UDP_CANDIDATES' in data and b'gpux.firstAuthenticated' in data
                 assert str(Path.home()).lower().encode() not in data.lower() and str(Path.home().as_posix()).lower().encode() not in data.lower()
             if data[4]==2:
                 start,=struct.unpack_from('<Q',data,32)

@@ -60,7 +60,7 @@ func run() error {
 	defer l.Close()
 	ctx, cancel := signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM)
 	defer cancel()
-	log.Printf("GPUX stream/1 listening on %s, TLS 1.3, certificate expires %s", l.Addr(), leaf.NotAfter.UTC().Format(time.RFC3339))
+	log.Printf("GPUX stream/1 listening on %s, TLS 1.3, BBR standard, certificate expires %s", l.Addr(), leaf.NotAfter.UTC().Format(time.RFC3339))
 	report := func() {
 		st := &service.Stats
 		log.Printf("METRICS quic=%d tcp=%d dns=%d active=%d rejected=%d failures=%d up=%d down=%d", st.Connections.Load(), st.Opened.Load(), st.Lookup.Load(), st.InUse.Load(), st.Rejected.Load(), st.Failed.Load(), st.Up.Load(), st.Down.Load())

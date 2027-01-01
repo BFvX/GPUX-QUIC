@@ -11,6 +11,8 @@ import (
 	"time"
 
 	quic "github.com/apernet/quic-go"
+	"github.com/xtls/xray-core/transport/internet/hysteria/congestion"
+	"github.com/xtls/xray-core/transport/internet/hysteria/congestion/bbr"
 )
 
 // PacketDial is provided by Xray, so interface selection and platform
@@ -69,6 +71,7 @@ func (c *Client) connect(ctx context.Context) (*quic.Conn, error) {
 		pc.Close()
 		return nil, err
 	}
+	congestion.UseBBR(q, bbr.ProfileStandard)
 	stopClose := context.AfterFunc(c.ctx, func() { _ = q.CloseWithError(0, "closed") })
 	context.AfterFunc(q.Context(), func() { stopClose(); pc.Close() })
 	return q, nil

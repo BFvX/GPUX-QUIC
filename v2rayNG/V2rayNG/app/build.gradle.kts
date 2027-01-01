@@ -23,8 +23,8 @@ android {
         applicationId = "com.v2ray.ang.gpux"
         minSdk = 24
         targetSdk = 37
-        versionCode = 770
-        versionName = "2.4.10-gpux.1"
+        versionCode = 771
+        versionName = "2.4.10-gpux.2"
 
         val abiFilterList = providers.gradleProperty("ABI_FILTERS").orNull?.split(';')
         splits {

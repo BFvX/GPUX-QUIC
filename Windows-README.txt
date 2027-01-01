@@ -1,4 +1,4 @@
-v2rayN GPUX  ·  Windows x64  ·  本地构建
+v2rayN GPUX 1.1  ·  Windows x64  ·  本地构建
 
 首次使用
 1. 把整个目录解压到可写的新文件夹，保留 bin 目录。请勿覆盖原版 v2rayN。
@@ -14,6 +14,8 @@ v2rayN GPUX  ·  Windows x64  ·  本地构建
 • 测速时选真连接测试。两个服务端口都走 UDP，对同端口做 TCP Ping 可能显示失败。
 
 协议和维护
+• GPUX 的 TCP 通过 QUIC 流传输，采用 BBR standard 拥塞控制。
+• GPUX/2 启动时以三个 UDP 源端口同时认证，只有先完成的一条发送业务。会话中不换路。需要单路兼容时，请退出本副本，在新的终端仅为本进程设置 GPUX_UDP_CANDIDATES=1 再启动。
 • 每个应用 TCP 连接使用一条双向 QUIC 流。服务器证书名由 SNI 指定，客户端严格校验证书。
 • UDP 走 GPUX/2，支持服务器下行 FEC。当前 1400 字节封装上限允许最多 1324 字节的上行 UDP 载荷，超限单包会丢弃。
 • QUIC 和 GPUX/2 分别使用独立的密钥。链接、二维码、运行后的 guiConfigs 和 binConfigs 都应按密码保管。

@@ -220,7 +220,7 @@ func (c *Client) getUDP(ctx context.Context) (*udpRun, error) {
 		ready := make(chan struct{})
 		c.creating = ready
 		c.mu.Unlock()
-		s, err := connect(ctx, c.cfg, c.dial, new(counters))
+		s, err := connectAtStartup(ctx, c.cfg, c.dial, new(counters))
 		c.mu.Lock()
 		var u *udpRun
 		if err == nil {

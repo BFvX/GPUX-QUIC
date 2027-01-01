@@ -59,7 +59,7 @@ try {
         $bin="$app/bin/xray"
         New-Item -ItemType Directory -Force $bin|Out-Null
         Set-Location $core
-        go build -trimpath -ldflags '-s -w -checklinkname=0' -o "$bin/xray.exe" ./main
+        go build -buildvcs=false -trimpath -ldflags '-s -w -checklinkname=0' -o "$bin/xray.exe" ./main
         Set-Location $win
         dotnet publish v2rayN.Windows/v2rayN.Windows.csproj -r win-x64 -c Release --self-contained true -o "$dest/publish" -p:DebugType=None -p:DebugSymbols=false -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:EnableCompressionInSingleFile=true
         Copy-Item "$dest/publish/v2rayN.exe" $app

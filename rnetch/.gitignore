@@ -1,0 +1,10 @@
+/target/
+/deps/
+/config.xml
+/bf6-isif.xml
+/native/
+/metrics.json*
+/stop.request
+*.local.*
+*.log
+*.pdb
