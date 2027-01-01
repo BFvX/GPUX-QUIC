@@ -2198,5 +2198,787 @@
         "received": 7896
       }
     }
-  ]
+  ],
+  "buffer": [
+    {
+      "protocol": "GPUX",
+      "target": 5,
+      "sent": 1563,
+      "received": 1550,
+      "loss": 0.8317,
+      "mbps": 4.96,
+      "listener": 0,
+      "flow": 0,
+      "host": 0
+    },
+    {
+      "protocol": "HY2",
+      "target": 5,
+      "sent": 1563,
+      "received": 1416,
+      "loss": 9.405,
+      "mbps": 4.531,
+      "listener": 0,
+      "flow": 0,
+      "host": 0
+    },
+    {
+      "protocol": "HY2",
+      "target": 15,
+      "sent": 4686,
+      "received": 2378,
+      "loss": 49.2531,
+      "mbps": 7.424,
+      "listener": 0,
+      "flow": 2075,
+      "host": 2075
+    },
+    {
+      "protocol": "GPUX",
+      "target": 15,
+      "sent": 4686,
+      "received": 4659,
+      "loss": 0.5762,
+      "mbps": 14.908,
+      "listener": 0,
+      "flow": 0,
+      "host": 0
+    },
+    {
+      "protocol": "GPUX",
+      "target": 25,
+      "sent": 7812,
+      "received": 7800,
+      "loss": 0.1536,
+      "mbps": 24.959,
+      "listener": 0,
+      "flow": 0,
+      "host": 0
+    },
+    {
+      "protocol": "HY2",
+      "target": 25,
+      "sent": 7812,
+      "received": 5071,
+      "loss": 35.087,
+      "mbps": 16.084,
+      "listener": 0,
+      "flow": 2130,
+      "host": 2130
+    },
+    {
+      "protocol": "HY2",
+      "target": 40,
+      "sent": 12501,
+      "received": 4711,
+      "loss": 62.315,
+      "mbps": 15.075,
+      "listener": 0,
+      "flow": 886,
+      "host": 886
+    },
+    {
+      "protocol": "GPUX",
+      "target": 40,
+      "sent": 12501,
+      "received": 5715,
+      "loss": 54.2837,
+      "mbps": 18.287,
+      "listener": 0,
+      "flow": 0,
+      "host": 0
+    }
+  ],
+  "cc": {
+    "GPUX": {
+      "echo": {
+        "n": 1920,
+        "received": 1920,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "avg": 151.217,
+        "p50": 130.591,
+        "p95": 266.568,
+        "p99": 376.072,
+        "max": 518.298,
+        "over150_or_missing": 392,
+        "miss150_pct": 20.417
+      },
+      "echo_rounds": [
+        {
+          "n": 480,
+          "received": 480,
+          "missing": 0,
+          "missing_pct": 0.0,
+          "avg": 158.265,
+          "p50": 131.264,
+          "p95": 267.015,
+          "p99": 391.348,
+          "max": 516.918,
+          "over150_or_missing": 101,
+          "miss150_pct": 21.042
+        },
+        {
+          "n": 480,
+          "received": 480,
+          "missing": 0,
+          "missing_pct": 0.0,
+          "avg": 140.7,
+          "p50": 124.408,
+          "p95": 252.726,
+          "p99": 254.626,
+          "max": 378.548,
+          "over150_or_missing": 76,
+          "miss150_pct": 15.833
+        },
+        {
+          "n": 480,
+          "received": 480,
+          "missing": 0,
+          "missing_pct": 0.0,
+          "avg": 145.058,
+          "p50": 122.609,
+          "p95": 251.438,
+          "p99": 314.118,
+          "max": 376.851,
+          "over150_or_missing": 100,
+          "miss150_pct": 20.833
+        },
+        {
+          "n": 480,
+          "received": 480,
+          "missing": 0,
+          "missing_pct": 0.0,
+          "avg": 160.843,
+          "p50": 130.85,
+          "p95": 267.963,
+          "p99": 393.2,
+          "max": 518.298,
+          "over150_or_missing": 115,
+          "miss150_pct": 23.958
+        }
+      ],
+      "first": {
+        "n": 120,
+        "received": 120,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "avg": 210.541,
+        "p50": 190.997,
+        "p95": 292.553,
+        "p99": 315.649,
+        "max": 323.45,
+        "over150_or_missing": 120,
+        "miss150_pct": 100.0
+      },
+      "first_rounds": [
+        {
+          "n": 30,
+          "received": 30,
+          "missing": 0,
+          "missing_pct": 0.0,
+          "avg": 206.752,
+          "p50": 190.167,
+          "p95": 298.134,
+          "p99": 323.45,
+          "max": 323.45,
+          "over150_or_missing": 30,
+          "miss150_pct": 100.0
+        },
+        {
+          "n": 30,
+          "received": 30,
+          "missing": 0,
+          "missing_pct": 0.0,
+          "avg": 211.968,
+          "p50": 184.343,
+          "p95": 290.937,
+          "p99": 293.785,
+          "max": 293.785,
+          "over150_or_missing": 30,
+          "miss150_pct": 100.0
+        },
+        {
+          "n": 30,
+          "received": 30,
+          "missing": 0,
+          "missing_pct": 0.0,
+          "avg": 192.269,
+          "p50": 183.783,
+          "p95": 220.746,
+          "p99": 267.45,
+          "max": 267.45,
+          "over150_or_missing": 30,
+          "miss150_pct": 100.0
+        },
+        {
+          "n": 30,
+          "received": 30,
+          "missing": 0,
+          "missing_pct": 0.0,
+          "avg": 231.175,
+          "p50": 206.425,
+          "p95": 307.788,
+          "p99": 315.649,
+          "max": 315.649,
+          "over150_or_missing": 30,
+          "miss150_pct": 100.0
+        }
+      ],
+      "down": {
+        "median": 0.747,
+        "runs": [
+          0.785,
+          0.903,
+          0.709,
+          0.534
+        ]
+      },
+      "up": {
+        "median": 9.155,
+        "runs": [
+          9.143,
+          9.148,
+          9.161,
+          9.235
+        ]
+      }
+    },
+    "BBR": {
+      "echo": {
+        "n": 1920,
+        "received": 1920,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "avg": 140.85,
+        "p50": 124.935,
+        "p95": 254.587,
+        "p99": 318.499,
+        "max": 505.522,
+        "over150_or_missing": 343,
+        "miss150_pct": 17.865
+      },
+      "echo_rounds": [
+        {
+          "n": 480,
+          "received": 480,
+          "missing": 0,
+          "missing_pct": 0.0,
+          "avg": 152.043,
+          "p50": 125.821,
+          "p95": 255.994,
+          "p99": 380.632,
+          "max": 505.522,
+          "over150_or_missing": 104,
+          "miss150_pct": 21.667
+        },
+        {
+          "n": 480,
+          "received": 480,
+          "missing": 0,
+          "missing_pct": 0.0,
+          "avg": 144.232,
+          "p50": 125.194,
+          "p95": 254.445,
+          "p99": 379.957,
+          "max": 503.619,
+          "over150_or_missing": 76,
+          "miss150_pct": 15.833
+        },
+        {
+          "n": 480,
+          "received": 480,
+          "missing": 0,
+          "missing_pct": 0.0,
+          "avg": 134.749,
+          "p50": 116.53,
+          "p95": 237.856,
+          "p99": 303.21,
+          "max": 425.992,
+          "over150_or_missing": 82,
+          "miss150_pct": 17.083
+        },
+        {
+          "n": 480,
+          "received": 480,
+          "missing": 0,
+          "missing_pct": 0.0,
+          "avg": 132.377,
+          "p50": 115.584,
+          "p95": 237.436,
+          "p99": 302.766,
+          "max": 304.646,
+          "over150_or_missing": 81,
+          "miss150_pct": 16.875
+        }
+      ],
+      "first": {
+        "n": 120,
+        "received": 119,
+        "missing": 1,
+        "missing_pct": 0.8333,
+        "avg": 192.66,
+        "p50": 181.687,
+        "p95": 272.731,
+        "p99": 291.623,
+        "max": 339.737,
+        "over150_or_missing": 120,
+        "miss150_pct": 100.0
+      },
+      "first_rounds": [
+        {
+          "n": 30,
+          "received": 30,
+          "missing": 0,
+          "missing_pct": 0.0,
+          "avg": 195.955,
+          "p50": 184.759,
+          "p95": 279.335,
+          "p99": 291.623,
+          "max": 291.623,
+          "over150_or_missing": 30,
+          "miss150_pct": 100.0
+        },
+        {
+          "n": 30,
+          "received": 29,
+          "missing": 1,
+          "missing_pct": 3.3333,
+          "avg": 195.351,
+          "p50": 184.111,
+          "p95": 271.331,
+          "p99": 274.851,
+          "max": 274.851,
+          "over150_or_missing": 30,
+          "miss150_pct": 100.0
+        },
+        {
+          "n": 30,
+          "received": 30,
+          "missing": 0,
+          "missing_pct": 0.0,
+          "avg": 196.736,
+          "p50": 176.503,
+          "p95": 276.726,
+          "p99": 339.737,
+          "max": 339.737,
+          "over150_or_missing": 30,
+          "miss150_pct": 100.0
+        },
+        {
+          "n": 30,
+          "received": 30,
+          "missing": 0,
+          "missing_pct": 0.0,
+          "avg": 182.69,
+          "p50": 175.796,
+          "p95": 258.446,
+          "p99": 261.913,
+          "max": 261.913,
+          "over150_or_missing": 30,
+          "miss150_pct": 100.0
+        }
+      ],
+      "down": {
+        "median": 12.907,
+        "runs": [
+          10.184,
+          12.769,
+          13.045,
+          13.726
+        ]
+      },
+      "up": {
+        "median": 9.193,
+        "runs": [
+          8.934,
+          9.408,
+          9.189,
+          9.197
+        ]
+      },
+      "extended": {
+        "median": 28.168,
+        "runs": [
+          42.81,
+          12.193,
+          57.285,
+          13.525
+        ]
+      }
+    },
+    "HY2": {
+      "echo": {
+        "n": 1920,
+        "received": 1920,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "avg": 167.518,
+        "p50": 130.431,
+        "p95": 327.668,
+        "p99": 461.421,
+        "max": 600.098,
+        "over150_or_missing": 569,
+        "miss150_pct": 29.635
+      },
+      "echo_rounds": [
+        {
+          "n": 480,
+          "received": 480,
+          "missing": 0,
+          "missing_pct": 0.0,
+          "avg": 172.081,
+          "p50": 134.85,
+          "p95": 336.213,
+          "p99": 461.143,
+          "max": 524.099,
+          "over150_or_missing": 133,
+          "miss150_pct": 27.708
+        },
+        {
+          "n": 480,
+          "received": 480,
+          "missing": 0,
+          "missing_pct": 0.0,
+          "avg": 146.924,
+          "p50": 119.832,
+          "p95": 250.101,
+          "p99": 377.505,
+          "max": 562.924,
+          "over150_or_missing": 105,
+          "miss150_pct": 21.875
+        },
+        {
+          "n": 480,
+          "received": 480,
+          "missing": 0,
+          "missing_pct": 0.0,
+          "avg": 158.818,
+          "p50": 123.148,
+          "p95": 314.749,
+          "p99": 440.807,
+          "max": 502.306,
+          "over150_or_missing": 129,
+          "miss150_pct": 26.875
+        },
+        {
+          "n": 480,
+          "received": 480,
+          "missing": 0,
+          "missing_pct": 0.0,
+          "avg": 192.251,
+          "p50": 130.451,
+          "p95": 389.424,
+          "p99": 514.857,
+          "max": 600.098,
+          "over150_or_missing": 202,
+          "miss150_pct": 42.083
+        }
+      ],
+      "first": {
+        "n": 120,
+        "received": 120,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "avg": 209.929,
+        "p50": 191.165,
+        "p95": 297.314,
+        "p99": 454.002,
+        "max": 489.824,
+        "over150_or_missing": 120,
+        "miss150_pct": 100.0
+      },
+      "first_rounds": [
+        {
+          "n": 30,
+          "received": 30,
+          "missing": 0,
+          "missing_pct": 0.0,
+          "avg": 205.554,
+          "p50": 193.61,
+          "p95": 297.314,
+          "p99": 300.027,
+          "max": 300.027,
+          "over150_or_missing": 30,
+          "miss150_pct": 100.0
+        },
+        {
+          "n": 30,
+          "received": 30,
+          "missing": 0,
+          "missing_pct": 0.0,
+          "avg": 200.152,
+          "p50": 178.855,
+          "p95": 311.793,
+          "p99": 454.002,
+          "max": 454.002,
+          "over150_or_missing": 30,
+          "miss150_pct": 100.0
+        },
+        {
+          "n": 30,
+          "received": 30,
+          "missing": 0,
+          "missing_pct": 0.0,
+          "avg": 215.333,
+          "p50": 204.75,
+          "p95": 277.662,
+          "p99": 278.163,
+          "max": 278.163,
+          "over150_or_missing": 30,
+          "miss150_pct": 100.0
+        },
+        {
+          "n": 30,
+          "received": 30,
+          "missing": 0,
+          "missing_pct": 0.0,
+          "avg": 218.675,
+          "p50": 188.72,
+          "p95": 320.715,
+          "p99": 489.824,
+          "max": 489.824,
+          "over150_or_missing": 30,
+          "miss150_pct": 100.0
+        }
+      ],
+      "down": {
+        "median": 10.29,
+        "runs": [
+          9.929,
+          12.403,
+          7.95,
+          10.651
+        ]
+      },
+      "up": {
+        "median": 8.331,
+        "runs": [
+          8.238,
+          8.424,
+          9.041,
+          5.453
+        ]
+      },
+      "extended": {
+        "median": 31.147,
+        "runs": [
+          13.63,
+          65.263,
+          15.115,
+          47.179
+        ]
+      }
+    }
+  },
+  "cc_n": 4,
+  "cc_skew": 0.761,
+  "cc_maps": [
+    "A",
+    "B",
+    "B",
+    "A"
+  ],
+  "interop": {
+    "Stock": {
+      "echo": {
+        "n": 768,
+        "received": 768,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "avg": 161.25,
+        "p50": 128.068,
+        "p95": 315.704,
+        "p99": 440.225,
+        "max": 514.756,
+        "over150_or_missing": 201,
+        "miss150_pct": 26.172
+      },
+      "echo_rounds": [
+        {
+          "n": 256,
+          "received": 256,
+          "missing": 0,
+          "missing_pct": 0.0,
+          "avg": 151.019,
+          "p50": 127.633,
+          "p95": 259.368,
+          "p99": 381.976,
+          "max": 384.349,
+          "over150_or_missing": 51,
+          "miss150_pct": 19.922
+        },
+        {
+          "n": 256,
+          "received": 256,
+          "missing": 0,
+          "missing_pct": 0.0,
+          "avg": 156.148,
+          "p50": 124.676,
+          "p95": 315.822,
+          "p99": 440.225,
+          "max": 441.147,
+          "over150_or_missing": 58,
+          "miss150_pct": 22.656
+        },
+        {
+          "n": 256,
+          "received": 256,
+          "missing": 0,
+          "missing_pct": 0.0,
+          "avg": 176.583,
+          "p50": 129.172,
+          "p95": 326.995,
+          "p99": 451.77,
+          "max": 514.756,
+          "over150_or_missing": 92,
+          "miss150_pct": 35.938
+        }
+      ],
+      "down": {
+        "median": 31.959,
+        "runs": [
+          37.196,
+          12.478,
+          31.959
+        ]
+      },
+      "up": {
+        "median": 8.862,
+        "runs": [
+          8.862,
+          8.864,
+          8.6
+        ]
+      }
+    },
+    "Both": {
+      "echo": {
+        "n": 768,
+        "received": 768,
+        "missing": 0,
+        "missing_pct": 0.0,
+        "avg": 146.409,
+        "p50": 125.967,
+        "p95": 256.854,
+        "p99": 320.32,
+        "max": 444.823,
+        "over150_or_missing": 164,
+        "miss150_pct": 21.354
+      },
+      "echo_rounds": [
+        {
+          "n": 256,
+          "received": 256,
+          "missing": 0,
+          "missing_pct": 0.0,
+          "avg": 157.451,
+          "p50": 126.871,
+          "p95": 258.53,
+          "p99": 382.986,
+          "max": 444.823,
+          "over150_or_missing": 66,
+          "miss150_pct": 25.781
+        },
+        {
+          "n": 256,
+          "received": 256,
+          "missing": 0,
+          "missing_pct": 0.0,
+          "avg": 132.646,
+          "p50": 116.836,
+          "p95": 238.148,
+          "p99": 244.424,
+          "max": 306.997,
+          "over150_or_missing": 43,
+          "miss150_pct": 16.797
+        },
+        {
+          "n": 256,
+          "received": 256,
+          "missing": 0,
+          "missing_pct": 0.0,
+          "avg": 149.131,
+          "p50": 125.686,
+          "p95": 255.623,
+          "p99": 318.002,
+          "max": 380.618,
+          "over150_or_missing": 55,
+          "miss150_pct": 21.484
+        }
+      ],
+      "down": {
+        "median": 15.478,
+        "runs": [
+          13.342,
+          44.245,
+          15.478
+        ]
+      },
+      "up": {
+        "median": 8.679,
+        "runs": [
+          8.608,
+          8.921,
+          8.679
+        ]
+      }
+    }
+  },
+  "interop_n": 3,
+  "fair": {
+    "solo": {
+      "Stock": {
+        "runs": [
+          49.997,
+          48.64,
+          31.897
+        ],
+        "median": 48.64
+      },
+      "Both": {
+        "runs": [
+          43.681,
+          30.104,
+          36.483
+        ],
+        "median": 36.483
+      },
+      "HY2": {
+        "runs": [
+          52.377,
+          69.203,
+          4.372
+        ],
+        "median": 52.377
+      }
+    },
+    "shared": {
+      "Stock": {
+        "runs": [
+          4.742,
+          6.679,
+          6.167
+        ],
+        "median": 6.167
+      },
+      "Both": {
+        "runs": [
+          5.071,
+          4.419,
+          7.63
+        ],
+        "median": 5.071
+      },
+      "HY2": {
+        "runs": [
+          9.858,
+          7.51,
+          4.652
+        ],
+        "median": 7.51
+      }
+    }
+  },
+  "first_mover": 7
 }

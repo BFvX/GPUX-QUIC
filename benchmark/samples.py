@@ -77,8 +77,8 @@ def echo(ports,peer,duration,networks=('tcp','udp'),ready=None,after=None):
         result={'begin':started,'duration':duration,'elapsed_s':round(finish-start,3),'metrics':{},'skew_p99_ms':{},'rtt_ms':{}}
         for net in networks:
             result['metrics'][net]={};result['rtt_ms'][net]={}
-            a,b=(d[(net,name)]['sent'] for name in ports)
-            result['skew_p99_ms'][net]=pct([abs(i-j)*1000 for i,j in zip(a,b)],99)
+            columns=[d[(net,name)]['sent'] for name in ports]
+            result['skew_p99_ms'][net]=pct([(max(times)-min(times))*1000 for times in zip(*columns)],99)
             for name in ports:
                 row=d[(net,name)]
                 assert not row['errors'] and not row['bad'], (net,name,row['errors'],row['bad'])
@@ -102,8 +102,7 @@ def first_response(ports,peer,n=200):
     for i in range(n):
         target=now()+.003
         times=parallel({k:lambda k=k,p=p:run(k,p,target) for k,p in ports.items()})
-        a,b=times.values()
-        offsets.append(abs(a-b)*1e3)
+        offsets.append((max(times.values())-min(times.values()))*1e3)
         if i%50==49:print('fresh connections',i+1,flush=True)
         if (slack:=target+.25-now())>0:time.sleep(slack)
     return dict(begin=begin,metrics={k:stats(v) for k,v in vals.items()},rtt_ms=vals,errors=errors,skew_p99_ms=pct(offsets,99))

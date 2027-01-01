@@ -10,3 +10,7 @@
 **/__pycache__/
 /qa/WinCheck/bin/
 /qa/WinCheck/obj/
+**/.gitmodules
+/benchmark/local-run*/
+/GPUX-datagram/build/
+/experiments/results/
