@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="menu_item_import_config_manually_gpux">إضافة [GPUX]</string>
+    <string name="gpux_title">GPUX · QUIC + UDP/FEC</string>
+    <string name="gpux_tcp_key">QUIC / TCP · كلمة المرور</string>
+    <string name="gpux_udp_key">GPUX/2 · UDP · كلمة المرور</string>
+    <string name="gpux_udp_port">GPUX/2 · UDP · المنفذ</string>
+    <string name="gpux_error">GPUX · قيمة غير صالحة (IP / SNI / TCP / UDP)</string>
+</resources>

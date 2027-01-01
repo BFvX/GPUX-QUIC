@@ -1,0 +1,23 @@
+[Unit]
+Description=GPUX/2 authenticated datagrams with adaptive downlink redundancy
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+DynamicUser=yes
+WorkingDirectory=/opt/gpux-datagram
+EnvironmentFile=/etc/gpux-datagram/udp.env
+ExecStart=/opt/gpux-datagram/gpux_server --listen-host 192.0.2.7 --listen-port 24806 --token-env GPUX_UDP_KEY --encryption chacha20-poly1305 --reject-special-remotes 1 --max-tunnel-packet-size 1400 --fec-downlink 1 --fec-downlink-k 1 --fec-group-max-us 3500 --fec-repeat-us 9000 --fec-adaptive 1 --fec-burst-predict 1 --fec-min-copies 2 --downlink-deadline-ms 40 --pacing-interval-us 0 --metrics-interval-ms 60000 --verbose-data 0
+Restart=on-failure
+RestartSec=5
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectHome=yes
+ProtectSystem=strict
+NoNewPrivileges=yes
+LimitCORE=0
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="menu_item_import_config_manually_gpux">添加 [GPUX]</string>
+    <string name="gpux_title">GPUX · QUIC + UDP/FEC</string>
+    <string name="gpux_tcp_key">QUIC 密钥（64 位十六进制）</string>
+    <string name="gpux_udp_key">UDP 密钥（64 位十六进制）</string>
+    <string name="gpux_udp_port">GPUX/2 游戏 UDP 端口</string>
+    <string name="gpux_error">请检查 IP、证书域名、两个不同的端口和两把独立的 64 位十六进制密钥</string>
+</resources>

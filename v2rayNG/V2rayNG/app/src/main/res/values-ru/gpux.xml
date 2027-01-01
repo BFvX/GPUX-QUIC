@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="menu_item_import_config_manually_gpux">Добавить GPUX</string>
+    <string name="gpux_title">GPUX · QUIC + UDP/FEC</string>
+    <string name="gpux_tcp_key">QUIC / TCP · Пароль</string>
+    <string name="gpux_udp_key">GPUX/2 · UDP · Пароль</string>
+    <string name="gpux_udp_port">GPUX/2 · UDP · Порт</string>
+    <string name="gpux_error">GPUX · Недопустимое значение (IP / SNI / TCP / UDP)</string>
+</resources>

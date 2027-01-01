@@ -1,0 +1,36 @@
+[Unit]
+Description=GPUX TCP streams over authenticated QUIC
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+DynamicUser=yes
+WorkingDirectory=/opt/gpux-stream
+LoadCredential=relay.key:/etc/gpux-stream/relay.key
+LoadCredential=fullchain.pem:/etc/letsencrypt/live/relay.example.org/fullchain.pem
+LoadCredential=privkey.pem:/etc/letsencrypt/live/relay.example.org/privkey.pem
+ExecStart=/opt/gpux-stream/gpux-stream -listen 192.0.2.7:24807 -cert %d/fullchain.pem -key %d/privkey.pem -credential %d/relay.key -name relay.example.org
+Environment=GOMEMLIMIT=80MiB
+MemoryMax=144M
+LimitNOFILE=2048
+LimitCORE=0
+TasksMax=64
+CapabilityBoundingSet=
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectHome=yes
+ProtectSystem=strict
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictSUIDSGID=yes
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX AF_NETLINK
+LockPersonality=yes
+UMask=0077
+Restart=on-failure
+RestartSec=5s
+
+[Install]
+WantedBy=multi-user.target

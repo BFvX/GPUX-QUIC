@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="menu_item_import_config_manually_gpux">[GPUX] যোগ করুন</string>
+    <string name="gpux_title">GPUX · QUIC + UDP/FEC</string>
+    <string name="gpux_tcp_key">QUIC / TCP · পাসওয়ার্ড</string>
+    <string name="gpux_udp_key">GPUX/2 · UDP · পাসওয়ার্ড</string>
+    <string name="gpux_udp_port">GPUX/2 · UDP · পোর্ট</string>
+    <string name="gpux_error">GPUX · অবৈধ মান (IP / SNI / TCP / UDP)</string>
+</resources>

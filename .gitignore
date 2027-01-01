@@ -1,0 +1,12 @@
+/.tools/
+/out/
+/logs/
+*.pem
+*.p12
+*.key
+*.dpapi
+*.local
+*.pcap*
+**/__pycache__/
+/qa/WinCheck/bin/
+/qa/WinCheck/obj/

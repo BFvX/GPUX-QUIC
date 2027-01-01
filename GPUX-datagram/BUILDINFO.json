@@ -1,0 +1,22 @@
+{
+  "protocol": "GPUX/2",
+  "target": "x86_64-linux-musl",
+  "cpu": "baseline",
+  "linkage": "static",
+  "compiler": "Zig 0.15.2",
+  "openssl": "3.5.9",
+  "source_sha256": {
+    "gpux_adaptive.h": "77c3b30f3beb91fd09ce5460e445c0f002a152d5bc141c7f6909d567d49d9db9",
+    "gpux_handshake.cpp": "b06d412253e891d8ff94fd20912f7f08c80bd040d8b7481bba6dd4ad1e699e49",
+    "gpux_handshake.h": "1ee46000f83114c14fbc01d28b45ea8698ad49ab6337c631213bd95721289e80",
+    "gpux_protocol.cpp": "153d666d2254aa4e84cea6d40577c8373c7ca2f67dfd7955a08d798694f04c71",
+    "gpux_protocol.h": "db8d4d99acda952d356ba9d0c383035a5c5ed6bd52287052b702b0e563ad3272",
+    "gpux_protocol_tests.cpp": "aac785febb701dd6fff7f134ffe3de3fd7ebb15c192d25db1aaa882196f13db1",
+    "gpux_server.cpp": "0b050c83eabeff5d5171c19dc97797adac50f1363c7c740a6a476c1192d34a84"
+  },
+  "binary_sha256": "d0a0b03ee5abea9823d71a52cf3f6b66349242c73d69321d94461fad22cf79c2",
+  "checks": [
+    "C++ protocol regressions",
+    "ELF has no INTERP or NEEDED"
+  ]
+}

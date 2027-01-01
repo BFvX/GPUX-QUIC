@@ -1,0 +1,40 @@
+{
+  "Xray-core": {
+    "commit": "a16ff295c70e4b7d35b83500c530f3409faad9c4",
+    "base": "b1ed35bdafa1625a8764fe8df95009fc66df0841",
+    "branch": "gpux-quic"
+  },
+  "AndroidLibXrayLite": {
+    "commit": "f3482475878a02465a26e1f60f308d79cdbc63d4",
+    "base": "3cb2f5d29ed0d70e55749a41c2e5b4eedf4e8a75",
+    "branch": "gpux-quic"
+  },
+  "v2rayN": {
+    "commit": "4ac26c572a5bbb2cad89a88eba94a77478568c2f",
+    "base": "fe2afb850014acefae075b6fc20d93da394b4c6f",
+    "branch": "gpux-quic"
+  },
+  "v2rayNG": {
+    "commit": "48f943c0f7ded8f28e8c7fe4457a4e17c082c508",
+    "base": "e20a08af60cdf2fe6675421ddc7991f94b23e8e6",
+    "branch": "gpux-quic"
+  },
+  "v2rayN/v2rayN/GlobalHotKeys": {
+    "commit": "e507a76804b3500f84c14aae89447b3f9ea2a8ea"
+  },
+  "v2rayNG/hev-socks5-tunnel": {
+    "commit": "74a76b9eca60f34b72f333f8664d353a0c9adf20"
+  },
+  "v2rayNG/hev-socks5-tunnel/src/core": {
+    "commit": "d9c3901151692cd890f4a441f84d7c9cdb84540a"
+  },
+  "v2rayNG/hev-socks5-tunnel/third-part/hev-task-system": {
+    "commit": "9d9ecaeda89b063111def23cce37c4737a5c177d"
+  },
+  "v2rayNG/hev-socks5-tunnel/third-part/lwip": {
+    "commit": "8115cd6150ab32500db3d4d8bd8ad7ec6648534c"
+  },
+  "v2rayNG/hev-socks5-tunnel/third-part/yaml": {
+    "commit": "0c82efd10dc67b9e7f159d2c7f5d1dc3c1b5bc11"
+  }
+}
